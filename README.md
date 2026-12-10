@@ -25,10 +25,12 @@ robots, rovers and landers will share work at a Moon base.
 
 - 🚀 **Co-founder & CEO** of [Roatify](https://www.roatify.com), an AI-native logistics company
 - 🌕 **Lead researcher of [LunarHaul](https://github.com/azizjonrahimov/Lunar-Haul)**: a tested simulation of cargo, traffic and landings at NASA's planned Moon base, with **four research papers**
-- 🛰️ **Leader & Researcher, NASA Research Program** (2024), a program taught by NASA, Stanford and Harvard faculty
+- 🛰️ **Leader & Researcher, NASA Research Program** (2024), a research program taught by NASA, Stanford and Harvard faculty
 - 🎓 Founded **EduAI**, Central Asia's first international AI-driven research and internship platform (9,500+ students)
-- 🏅 **Gold Medal**, Tashkent International Mathematics Olympiad · Uzbekistan team for IMO and IPhO
-- 🏆 **Global Startup Awards 2025** winner · **President Tech Award** ($35,000)
+- 🏅 **Gold Medal**, Tashkent International Mathematics Olympiad · Uzbekistan National Team Member for IMO
+- 🏅 **Gold Medal**, National Uzbekistan Mathematics Olympiad
+- 🏆 **Global Startup Awards** Central Asia Winner for 2025 
+- 🏆 **President Tech Award** ($35,000)
 
 ---
 
